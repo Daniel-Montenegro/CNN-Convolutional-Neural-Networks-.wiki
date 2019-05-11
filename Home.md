@@ -21,6 +21,12 @@ De una forma muy primordial se toma que una neurona se asemeja a perceptron. La 
 
 Los procesos de aprendizaje se pueden dividir en aprendizaje supervisado y no supervisado. 
 
-Las CNNs son arquitecturas que presentan un aprendizaje no supervisado. presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otra 
+Las CNNs son arquitecturas que presentan un aprendizaje no supervisado. presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otro caracter especial es submuestreo, que por medio de aplicar un kernel se reduce el tamaño de la matriz de datos (más adelante se explica que es una matriz y porque se usan). 
+
+En teoría las CCN son un estudio de "ensayos", de tantear como y cual sería la forma en la cual se reduce el error del entrenamiento. Esto a pesar de que haya una teoría robusta de su funcionamiento. El resultado final de un entrenamiento en una red neuronal va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
+
+En este escrito se mostraran los temas siguiendo un proceso evolutivo en la dificultad a la hora de realizar un aprendizaje, como primera parte se hablara sobre el reconocimiento de dígitos escritos a mano los cuales no presentan una abstración muy alta, posteriormente la detección de objetos puntuales y finalmente la detección y clasificación de una gran variedad de objetos comunes (Carros, perros, personas, sillas, etc).
+
+
 
 ## Estructura 
