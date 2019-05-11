@@ -1,7 +1,8 @@
 # **Aprendiendo CCN desde cero.**
 
-*En este wiki se pretende mostrar un proceso de aprendizaje en el área del machine y deep learning, enfocándonos en las CNN. 
-Este wiki también pretende dar un camino en el proceso de aprendizaje en estas áreas.
+En este wiki se pretende mostrar los pasos en el proceso de aprendizaje del machine y deep learning (ML y DL), dirigidos a las CNNs. Los pasos que se mencionan indican los temas, lecturas y actividades realizadas. Por tanto se quiere brindar herramientas que ofrezcan un camino más "ligero" y optimo el cual repercuda en un proceso de aprendizaje cómodo y dirigido a este tema en especial.
+
+*Palabras claves:  CNN, machine learning, deep learning, convolución, pooling, perceptron, red neuronal.*
 
 ## Introducción
 
