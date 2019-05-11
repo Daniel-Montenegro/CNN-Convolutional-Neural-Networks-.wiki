@@ -13,6 +13,7 @@ Las CNN son inspiradas en las redes neuronales biológicas, en especial en las n
 * Las Capas son las regiones donde se realiza el aprendizaje, son las que re escalan la imagen, particionan, selecciona y guardan y realizan el cálculo para el entrenamiento y posterior aprendizaje. Se conoce un tipo de capas que se denominan capas ocultas las cuales solo indican que están en el interior de la primera y última capa.
 * El output es la señal de salida, es el resultado después del aprendizaje. 
 
+![Perceptron](https://cdn-images-1.medium.com/max/1600/1*_Zy1C83cnmYUdETCeQrOgA.png)
 
 De una forma muy primordial se toma que una neurona se asemeja a perceptron. La agrupación de perceptrones constituyen una capa y de la superposición de estas capas se construye las redes neuronales. Ver figura ([Estructura Neural network]) 
 
