@@ -1,7 +1,7 @@
 # **Aprendiendo CCN desde cero.**
 
-*En este wiki se pretende mostrar un proceso de aprendizaje en el área del machine y deep learning, enfocándonos en las CNN.** 
-Este wiki también pretende dar un camino en el proceso de aprendizaje en estas áreas.** *
+*En este wiki se pretende mostrar un proceso de aprendizaje en el área del machine y deep learning, enfocándonos en las CNN. 
+Este wiki también pretende dar un camino en el proceso de aprendizaje en estas áreas.
 
 ## Introducción
 
@@ -19,6 +19,8 @@ De una forma muy primordial se toma que una neurona se asemeja a perceptron. La 
 
 ![Estructura Neural network](https://lh3.googleusercontent.com/-0tZPMRmfk28/WcjGe9llJ1I/AAAAAAAAAc8/TqGUiIaGrVkge3sztuS2qClRnYh3v6MyACLcBGAs/s0/dnn.png)
 
-Los estudios realizados y que se presentarán en este escrito son a dígitos escritos a mano e imágenes de objetos cotidianos. 
+Los procesos de aprendizaje se pueden dividir en aprendizaje supervisado y no supervisado. 
+
+Las CNNs son arquitecturas que presentan un aprendizaje no supervisado. presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otra 
 
 ## Estructura 
