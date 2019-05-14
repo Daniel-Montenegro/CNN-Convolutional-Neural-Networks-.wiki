@@ -8,7 +8,7 @@ En este wiki se pretende mostrar los pasos en el proceso de aprendizaje del mach
 
 Las redes neuronales convolucionales (CCN) son una herramienta que busca reproducir los análisis y decisiones que puede tomar el cerebro humano. Se basa en poder detectar dígitos y figuras. 
 
-Las CNN son inspiradas en las redes neuronales biológicas, en especial en las neuronas que se encuentran en la corteza visual. las redes neuronales artificial básicas están constituidas por inputs, autputs y capas:
+Las CNN son inspiradas en las redes neuronales biológicas, en las neuronas que se encuentran en la corteza visual. Las redes neuronales (RN) artificial básicas están constituidas por inputs, autputs y capas:
 
 * El input es la señal de entrada, introduce los valores a las primeras capas que van hacer un aprendizaje. El input es la imagen que se desea identificar. 
 * Las Capas son las regiones donde se realiza el aprendizaje, son las que re escalan la imagen, particionan, selecciona y guardan y realizan el cálculo para el entrenamiento y posterior aprendizaje. Se conoce un tipo de capas que se denominan capas ocultas las cuales solo indican que están en el interior de la primera y última capa.
@@ -24,10 +24,29 @@ Los procesos de aprendizaje se pueden dividir en aprendizaje supervisado y no su
 
 Las CNNs son arquitecturas que presentan un aprendizaje no supervisado. presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otro caracter especial es submuestreo, que por medio de aplicar un kernel se reduce el tamaño de la matriz de datos (más adelante se explica que es una matriz y porque se usan). 
 
-En teoría las CCN son un estudio de "ensayos", de tantear como y cual sería la forma en la cual se reduce el error del entrenamiento. Esto a pesar de que haya una teoría robusta de su funcionamiento. El resultado final de un entrenamiento en una red neuronal va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
+En teoría las CCN son un estudio de "ensayos", de tantear como y cual sería la forma en la cual se reduce el error del entrenamiento. Esto a pesar de que haya una teoría robusta de su funcionamiento. El resultado final de un entrenamiento en una red neuronal (RN) va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
 
 En este escrito se mostraran los temas siguiendo un proceso evolutivo en la dificultad a la hora de realizar un aprendizaje, como primera parte se hablara sobre el reconocimiento de dígitos escritos a mano los cuales no presentan una abstración muy alta, posteriormente la detección de objetos puntuales y finalmente la detección y clasificación de una gran variedad de objetos comunes (Carros, perros, personas, sillas, etc).
 
 
 
-## Estructura 
+# Construyendo una CNN
+
+Lo primero que se debe tener claro es conocer cómo está constituido una RN, indagar por sus componentes y las funciones que cada una de ellas. En el proceso se comenzó con una red muy sencilla que hacía regresiones lineales, después se planteo poder clasificar una serie puntos en el espacio, donde el objetivo era decir que puntos estaban por encima y por debajo de una función gaussiana en 3D. Posteriormente se empezó a trabajar ya con CCN básicos (LeNet-5 y VGG).
+
+> En el siguiente link se pueden observar las redes que se han construido ([Repositorio_Ejemplos](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-)).
+
+En este sección mostraremos las partes fundamentales de CCN y como funciona, permitiendo desarrollar una idea general para la construcción de una RN básica. Además se mostraran los parámetros más relevantes que se usan en las RN de identificación de dígitos e imágenes.
+
+## Estructura CNNs
+
+En búsqueda desenmarañar las partes de una CNN miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas
+
+> Capas convolucionales: La 
+
+> Capas Submuestrelo (Pooling)
+
+> Capas (Fully-Connected)
+
+
+## Reconocimiento de dígitos y imágenes
