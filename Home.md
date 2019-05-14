@@ -56,11 +56,13 @@ Ahora nos podemos preguntar de que manera están constituidas las capas y cómo 
 
 ### Perceptron
 
-El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Fue un modelo presentado por Frank Rosenblatt en 1955 aproximadamente. Como ya se mencionó el perceptron en una unidad que a partir de un conjunto de valores de entrada *i* (input) se realiza una operación que da como resultado un valor de salida  (output). Los valores de entrada *i* están sopesado con un peso *W*. El valor de *W* en cada *i* indica la importancia de ese valor. Las operaciones que dan como resultado el output está dada por
+El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Fue un modelo presentado por Frank Rosenblatt en 1955 aproximadamente. Como ya se mencionó el perceptron en una unidad que a partir de un conjunto de valores de entrada *xi* (input) se realiza una operación que da como resultado un valor de salida  (output). Los valores de entrada *xi* están sopesado con un peso *W*. El valor de *W* en cada *i* indica la importancia de ese valor. Las operaciones que dan como resultado el output está dada por
 
-$\Sigma$
+> *Σ Wi*xi = output*  
 
- 
+El output además está determinado por otro parámetro el cual es conocido como el sesgo (*bias*) o el valor límite *b*. Este se puede entender como una cota que yo le asigno al perceptron a la hora de mostrar output, es como un parámetro de control. 
+
+**Poner una imagen... **
 
 Como se mostró en la figura [Perceptron]() **Organizar las referencias**
 
