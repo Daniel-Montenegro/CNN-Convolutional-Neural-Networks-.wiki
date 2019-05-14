@@ -44,18 +44,25 @@ En este sección mostraremos las partes fundamentales de CCN y como funciona, pe
 
 En búsqueda desenmarañar las partes de una CNN miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas
 
-> Capas convolucionales: La 
+> Capas convolucionales: Aplica un kernel a los datos de entrada (input) con el objetivo de tomar las señales más relevantes. 
 
-> Capas Submuestrelo (Pooling)
+> Capas Submuestrelo (Pooling): Aplica kernel sobre los datos de entrada para reducir el tamaño de matriz de datos.
 
-> Capas (Fully-Connected)
+> Capas (Fully-Connected): Es la capa encargada de conectar todos los outputs de las capas anteriores a ella y asigna el puntaje a cada output a partir de una función de activación que dará como resultado la clasificación.
+
+Mirar Imagen (......)
 
 Ahora nos podemos preguntar de que manera están constituidas las capas y cómo es que funcionan.
 
 ### Perceptron
 
-El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Como se mostró en la figura [Perceptron]()
+El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Fue un modelo presentado por Frank Rosenblatt en 1955 aproximadamente. Como ya se mencionó el perceptron en una unidad que a partir de un conjunto de valores de entrada *i* (input) se realiza una operación que da como resultado un valor de salida  (output). Los valores de entrada *i* están sopesado con un peso *W*. El valor de *W* en cada *i* indica la importancia de ese valor. Las operaciones que dan como resultado el output está dada por
 
+$\Sigma$
+
+ 
+
+Como se mostró en la figura [Perceptron]() **Organizar las referencias**
 
 
 ## Reconocimiento de dígitos y imágenes
