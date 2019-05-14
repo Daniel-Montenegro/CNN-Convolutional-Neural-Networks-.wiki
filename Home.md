@@ -38,6 +38,8 @@ Lo primero que se debe tener claro es conocer cómo está constituido una RN, in
 
 En este sección mostraremos las partes fundamentales de CCN y como funciona, permitiendo desarrollar una idea general para la construcción de una RN básica. Además se mostraran los parámetros más relevantes que se usan en las RN de identificación de dígitos e imágenes.
 
+
+
 ## Estructura CNNs
 
 En búsqueda desenmarañar las partes de una CNN miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas
@@ -47,6 +49,13 @@ En búsqueda desenmarañar las partes de una CNN miremos primero las partes más
 > Capas Submuestrelo (Pooling)
 
 > Capas (Fully-Connected)
+
+Ahora nos podemos preguntar de que manera están constituidas las capas y cómo es que funcionan.
+
+### Perceptron
+
+El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Como se mostró en la figura [Perceptron]()
+
 
 
 ## Reconocimiento de dígitos y imágenes
