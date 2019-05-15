@@ -91,6 +91,10 @@ Que pasa ahora si ocurre lo contrario, que se entre un "9" y se detecte un "4", 
 Cómo se menciono anteriormente las CNNs se dividen en capas, donde la transferencia de información entre capas está dada por el valor de los pesos a cada valor de salida calculado por la capa anterior. 
 
 * **Capa convolucional:**
+Una capa convolucional es un filtrado que se hace a una matriz de entrada. Este filtrado solo deja pasar los valores más relevantes, haciendo que la dimensión de los datos de entrada sea menor. Este filtrado se hace usando un kernel como se ve en la figura (...). **(explicar la imagen)** 
+
+*[Poner imagen del kernel para capa convolucional]*
+
 
 * **Capa submuestrelo (Pooling):**
 
