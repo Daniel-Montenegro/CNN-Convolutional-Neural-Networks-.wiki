@@ -58,13 +58,24 @@ Ahora nos podemos preguntar de que manera están constituidas las capas y cómo 
 
 El perceptron un concepto fundamental para el diseño y entendimiento de cualquier RN. Fue un modelo presentado por Frank Rosenblatt en 1955 aproximadamente. Como ya se mencionó el perceptron en una unidad que a partir de un conjunto de valores de entrada *xi* (input) se realiza una operación que da como resultado un valor de salida  (output). Los valores de entrada *xi* están sopesado con un peso *W*. El valor de *W* en cada *i* indica la importancia de ese valor. Las operaciones que dan como resultado el output está dada por
 
-> *Σ Wi*xi = output*  
+> *Σ Wi xi = output*  
 
 El output además está determinado por otro parámetro el cual es conocido como el sesgo (*bias*) o el valor límite *b*. Este se puede entender como una cota que yo le asigno al perceptron a la hora de mostrar output, es como un parámetro de control. 
 
 **Poner una imagen... **
 
 Como se mostró en la figura [Perceptron]() **Organizar las referencias**
+
+Cuando se agrupa una serie de perceptrones se obtiene una capa. Cada perceptron puede estar conectado a cada salida de la capa anterior (red densa), o se puede asociar una conexión específica para cada perceptron. Esto depende de la necesidades de la red. Algo que se debe visualizar en las RN es su estructura secuencial, la complejidad del problema que se quiera solucionar implicará romper con ello, haciendo que el proceso de entrenamiento tenga que devolverse hacia capas de atrás y adelante (estructura funcional) rompiendo el concepto de secuencial. 
+
+(imagen)
+
+### Pesos 
+
+Los pesos son parámetros muy relevantes en el diseño de RN, como ya se mencionó anteriormente los pesos son los indicadores de importancia de cada entrada y de este depende el entrenamiento. El sentido de decir que una RN está siendo entrenada está basada en la idea de poder variar los pesos y "adaptarlos".  El entrenamiento o el aprendizaje que se realiza en una RN es la forma en como modificar los pesos de cada input para que de una respuesta espera. En la actualidad hay muchas formas de obtener pesos, los cuales se presentaran más adelante.
+
+### Una idea burda de entrenamiento
+
 
 
 ## Reconocimiento de dígitos y imágenes
