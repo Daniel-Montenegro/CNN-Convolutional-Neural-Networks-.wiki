@@ -102,6 +102,10 @@ La capa se submuestreo se encarga básicamente en reducir de una forma gradual l
 ![Max-pooling](https://computersciencewiki.org/images/8/8a/MaxpoolSample2.png)
 
 * **Capa de conexión (Fully-connect):**
+La capa de conexión  es la ultima capa y es la responsable de dar el valor respuesta. Esta capa conecta cada neurona en ella con todos los valores repuesta de la capa anterior. 
+
+
+
 
 ## Reconocimiento de dígitos y imágenes
 
