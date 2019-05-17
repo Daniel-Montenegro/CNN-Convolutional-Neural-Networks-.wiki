@@ -104,8 +104,13 @@ La capa se submuestreo se encarga básicamente en reducir de una forma gradual l
 * **Capa de conexión (Fully-connect):**
 La capa de conexión  es la ultima capa y es la responsable de dar el valor respuesta. Esta capa conecta cada neurona en ella con todos los valores repuesta de la capa anterior. 
 
+Estas capas a su vez están acompañadas por otras capas o parámetros que ayudan a la hora de tener un buen resultado en el aprendizaje. Además algunos proporcionan robustes en el RN lo cual implica que en la misma no ocurra un *overfitting*.
 
+> Overfitting: Ocurre cuando después de un entrenamiento la red no aprende adecuadamente, o aprende pero los resultados que se compara con los datos de prueba no son comparables (entrena mal). Mas adelante se mostrará cómo mitigar este problema.
 
 
 ## Reconocimiento de dígitos y imágenes
 
+El reconocimiento de imágenes es un proceso que busca 
+
+## Cómo lidiar con el overfitting 
