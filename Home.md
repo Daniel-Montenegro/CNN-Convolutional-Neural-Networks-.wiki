@@ -96,8 +96,12 @@ Una capa convolucional es un filtrado que se hace a una matriz de entrada. Este 
 *[Poner imagen del kernel para capa convolucional]*
 
 
-* **Capa submuestrelo (Pooling):**
+* **Capa submuestreo (Pooling):**
+La capa se submuestreo se encarga básicamente en reducir de una forma gradual la dimensionalidad del valor de entrada. Esto se hace con el propósito de optimización en los calculos. Al igual que ocurre con la capa convolucional, esta capa también aplica un kernel que está definido por alguna función específica. El más conocido es el max-pooling, este lo que hace es tomar el valor mayor que encierra el kernel, como se ve en la siguiente imagen. Para que el cambio de dimensionalidad no sea tan brusco se tomo un kernel 2x2. 
+
+![Max-pooling](https://computersciencewiki.org/images/8/8a/MaxpoolSample2.png)
 
 * **Capa de conexión (Fully-connect):**
 
 ## Reconocimiento de dígitos y imágenes
+
