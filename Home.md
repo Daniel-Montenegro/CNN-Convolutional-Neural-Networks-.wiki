@@ -112,6 +112,8 @@ Estas capas a su vez están acompañadas por otras capas o parámetros que ayuda
 
 # Keras
 
+[Keras API](https://keras.io/) es una herramienta fenomenal escrita en código <python>. Esta librería se encarga de diseñar contenido que permite crear RN de alto nivel de una manera "sencilla". Permite correr [TensorFlow](https://www.tensorflow.org/learn), [MXNET](https://mxnet.apache.org/versions/master/faq/index.html), [Theano](http://deeplearning.net/software/theano/). 
+
 # Ejemplos
 
 * **Regresión (ajuste)**
