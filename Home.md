@@ -108,6 +108,17 @@ Estas capas a su vez están acompañadas por otras capas o parámetros que ayuda
 
 > Overfitting: Ocurre cuando después de un entrenamiento la red no aprende adecuadamente, o aprende pero los resultados que se compara con los datos de prueba no son comparables (entrena mal). Mas adelante se mostrará cómo mitigar este problema.
 
+## Primeros pasos en el diseño de RN y CNN
+
+# Keras
+
+# Ejemplos
+
+* **Regresión (ajuste)**
+
+
+* **Clasificación sencilla**
+
 ## Reconocimiento de dígitos y imágenes
 
 El reconocimiento de imágenes es un problema fundamental en los procesos de ML y DL. Lo que se hace generalmente en las CNN es clasificar imágenes y si es posible decir a que se parece. En este trabajo se mostrar una construcción evolutiva, yendo hacia la complejidad y poder resolver problemas más difíciles. Cómo primera parte se mostrará la elaboración de un CNN que detecte dígitos, la cual sera LeNet-5 que es conocido como el "hola mundo" en las CNNs. Después se la necesidad de poder reconocer formas y objetos en imágenes permitirá mostrar la siguiente CNN, la cual es más compleja en comparación con LeNet-5, esta es VGG. 
@@ -115,6 +126,8 @@ El reconocimiento de imágenes es un problema fundamental en los procesos de ML 
 * **LeNet:**
 
 * **VGG:**
+
+
 
 ## ¿ Cómo lidiar con el overfitting ?
 
