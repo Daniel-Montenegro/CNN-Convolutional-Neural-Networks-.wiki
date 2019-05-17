@@ -108,9 +108,11 @@ Estas capas a su vez están acompañadas por otras capas o parámetros que ayuda
 
 > Overfitting: Ocurre cuando después de un entrenamiento la red no aprende adecuadamente, o aprende pero los resultados que se compara con los datos de prueba no son comparables (entrena mal). Mas adelante se mostrará cómo mitigar este problema.
 
-
 ## Reconocimiento de dígitos y imágenes
 
-El reconocimiento de imágenes es un proceso que busca 
+El reconocimiento de imágenes es un problema fundamental en los procesos de ML y DL. Lo que se hace generalmente en las CNN es clasificar imágenes y si es posible decir a que se parece. Al ser un proceso muy fundamental en el entendimiento y en las CCNs en general, presentaremos dos redes neuronales que bus...
 
-## Cómo lidiar con el overfitting 
+
+## ¿ Cómo lidiar con el overfitting ?
+
+Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso es de vital importancia conocer y saber como mitigar su impacto.
