@@ -171,6 +171,10 @@ donde se tiene que
 
  ![BN 1](https://wikimedia.org/api/rest_v1/media/math/render/svg/cd0d3984435337cf2f54a8a37a8b59a2c9be3962) , ![BN 2](https://wikimedia.org/api/rest_v1/media/math/render/svg/ee0c29a63307bef096890d6afa3022f9a1ceb1b1)
 
+Como resultados importantes del BN se tiene que reducen el cambio de la covarianza interna y reduce la dependencia de los gradientes sobre la escala de los parámetros iniciales.
+
+
+[Sacado del articulo *Recent_Advances_in_Convolutional_Neural_Networks*]
 
 ## Data Set y Train
 
