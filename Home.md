@@ -115,6 +115,11 @@ Estas capas a su vez están acompañadas por otras capas o parámetros que ayuda
 [Keras API](https://keras.io/) es una herramienta fenomenal escrita en código `python`. Esta librería se encarga de diseñar contenido que permite crear RN profundas de alto nivel de una manera "sencilla", permitiendo correr [TensorFlow](https://www.tensorflow.org/learn), [MXNET](https://mxnet.apache.org/versions/master/faq/index.html), [Theano](http://deeplearning.net/software/theano/). 
 Keras se enfoca en que la sintaxis de los códigos sea lo más sencillo posible.
 
+Keras esta diseñado de una manera tal que uno define un `modelo` y a este se le van agregando capas (convolucional, submuestreo (`pooling layer`), densas, etc). Esto hace que construir las RN sea como un "armatodo", tu mismo construyes la arquitectura. Cada capa tiene funciones o parámetros definidos (optimizadores `optimizer`, función de perdida `loss`, etc), cada parámetro tiene una lista de tipos los cuales se seleccionan dependiendo del objetivo de la red y de un ensayo y error.  Además de construir la RN se debe entrenar la misma, para ellos se agrega al modelo una función que compila la red (`compile`), que la entrene (`fit`) y que compare los resultados de los datos de entrenamiento y los datos de comparación o testeo.
+
+
+
+
 Keras permite diseñar RN de forma secuencial y funcional. 
 
 > Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma ordenada, como una "`secuencia`". En queras la forma de decir que se va usar una RN `Secuencial` es definiendo el `modelo`, un ejemplo es la red `VGG16`. Para poder hacernos una idea miremos el siguiente código:
