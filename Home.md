@@ -109,7 +109,7 @@ Estas capas a su vez están acompañadas por otras capas o parámetros que ayuda
 
 ## Primeros pasos en el diseño de RN y CNN
 
-# Keras
+## Keras
 
 [Keras API](https://keras.io/) es una herramienta fenomenal escrita en código `python`. Esta librería se encarga de diseñar contenido que permite crear RN profundas de alto nivel de una manera "sencilla", permitiendo correr [TensorFlow](https://www.tensorflow.org/learn), [MXNET](https://mxnet.apache.org/versions/master/faq/index.html), [Theano](http://deeplearning.net/software/theano/). 
 Keras se enfoca en que la sintaxis de los códigos sea lo más sencillo posible.
@@ -129,7 +129,7 @@ Keras permite diseñar RN de forma secuencial y funcional.
 
 Para un mayor entendimiento del funcionamiento y sintaxis de [`keras`](https://keras.io/models/about-keras-models/) se recomienda visitar el sitio web. 
 
-# Ejemplos
+## Ejemplos
 
 * **Regresión (ajuste)**
 
@@ -148,4 +148,11 @@ El reconocimiento de imágenes es un problema fundamental en los procesos de ML 
 
 ## ¿ Cómo lidiar con el overfitting ?
 
-Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso es de vital importancia conocer y saber como mitigar su impacto.
+Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso es de vital importancia conocer y saber como mitigar su impacto. El overfitting como se ha mencionado se basa en que la RN no aprende de una manera correcta, esto puede ocurrir porque la RN se memoriza los pesos (los pesos quedan alamcenados en el kernel de python). [revisar]
+
+![Overfitting](http://www.cs.us.es/~fsancho/images/2016-12/overfitting.jpg)
+
+
+
+## Data Set y Train
+
