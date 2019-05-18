@@ -154,10 +154,14 @@ Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso 
 
 A continuación se mostraran diversas formas de contrarrestar este odioso problema:
 
-# Dropout 
-El `Dropout` es una forma de darle robustes a la RN. El cual consiste en darle una aleatoriedad a las neuronas que se entrenan en cada capa, cada vez que una capa va a calcular salidas, esta función dependiendo del porcentaje de neuronas en la capa entrene con las seleccionadas. `Dropout` permite así ahorrarse el problema de que la red esté memorizando los pesos.
+### Dropout 
+El `Dropout` es una forma de darle robustes a la RN. El cual consiste en darle una aleatoriedad al número de neuronas que se entrenan en cada capa. Esta función <dependiendo del porcentaje de neuronas excluidas en la capa donde la excusión> excluye una catidad de neuranas en la capa seleccionada, donde el número de neuronas excluidas viene dada por la probabilidad *p*, los entrenamientos solo realiza con las neuronas no seleccionadas, ver siguiente figura. `Dropout` permite así ahorrarse el problema de que la red esté memorizando los pesos y adaptandose a un conjunto de datos en particular.
 
 ![Dropout](https://qph.fs.quoracdn.net/main-qimg-94a1d5e149ab864bfa20ef7e5242777d.webp)
+
+### Batch Normalization
+
+
 
 ## Data Set y Train
 
