@@ -117,11 +117,15 @@ Keras se enfoca en que la sintaxis de los códigos sea lo más sencillo posible.
 
 Keras permite diseñar RN de forma secuencial y funcional. 
 
-> Una RN <Secuencial> es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma ordenada, como una "secuencia". En queras la forma de decir que se va usar una RN <Secuencial> es definiendo el <modelo>, un ejemplo es la red <VGG>. Para poder hacernos una idea miremos el siguiente código:
+> Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma ordenada, como una "secuencia". En queras la forma de decir que se va usar una RN <Secuencial> es definiendo el <modelo>, un ejemplo es la red <VGG>. Para poder hacernos una idea miremos el siguiente código:
 
 *[Poner el codigo de regresión lineal]*
 
-> Cuando se desea construir RN más complejas y de mejor rendimiento se usan RN funcionales. Estas a diferencia de las <Secuenciales> permite que en entrenamiento o calculos pueda saltarse capas o tomar capas que se entrenan o tienen entradas diferente a la capa que está realizando la capa inicial.   
+> Cuando se desea construir RN más complejas y de mejor rendimiento se usan RN funcionales. Estas a diferencia de las <Secuenciales> permite que en entrenamiento o calculos pueda saltarse capas o tomar capas que se entrenan o tienen entradas diferente a la capa que está realizando la capa inicial. Se podría decir que cualquier RN se podría hacer <funcional>  pero no sería eficiente y complicaría mucho el código. A continuación se mostrará un ejemplo de una red funcional: 
+
+*[Poner LeNet funcional]*
+
+Para un mayor entendimiento del funcionamiento y sintaxis de <keras> se recomienda visitar el sitio web. 
 
 # Ejemplos
 
