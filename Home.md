@@ -39,7 +39,6 @@ Lo primero que se debe tener claro es conocer cómo está constituido una RN, in
 En este sección mostraremos las partes fundamentales de CCN y como funciona, permitiendo desarrollar una idea general para la construcción de una RN básica. Además se mostraran los parámetros más relevantes que se usan en las RN de identificación de dígitos e imágenes.
 
 
-
 ## Estructura CNNs
 
 En búsqueda desenmarañar las partes de una CNN miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas
@@ -118,18 +117,17 @@ Keras se enfoca en que la sintaxis de los códigos sea lo más sencillo posible.
 Keras esta diseñado de una manera tal que uno define un `modelo` y a este se le van agregando capas (convolucional, submuestreo (`pooling layer`), densas, etc). Esto hace que construir las RN sea como un "armatodo", tu mismo construyes la arquitectura. Cada capa tiene funciones o parámetros definidos (optimizadores `optimizer`, función de perdida `loss`, etc), cada parámetro tiene una lista de tipos los cuales se seleccionan dependiendo del objetivo de la red y de un ensayo y error.  Además de construir la RN se debe entrenar la misma, para ellos se agrega al modelo una función que compila la red (`compile`), que la entrene (`fit`) y que compare los resultados de los datos de entrenamiento y los datos de comparación o testeo (`score`). Más adelante se tratará con aquello que tiene que ver con los datos de entrenamiento (**data train**) y los datos de comparación o testeo (**data test**). 
 
 
-
 Keras permite diseñar RN de forma secuencial y funcional. 
 
 > Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma ordenada, como una "`secuencia`". En queras la forma de decir que se va usar una RN `Secuencial` es definiendo el `modelo`, un ejemplo es la red `VGG16`. Para poder hacernos una idea miremos el siguiente código:
 
-*[Poner el codigo de regresión lineal]*
+*[Poner el código de regresión lineal]*
 
 > Cuando se desea construir RN más complejas y de mejor rendimiento se usan RN funcionales. Estas a diferencia de las `Secuenciales` permite que en entrenamiento o cálculos pueda saltarse capas o tomar capas que se entrenan o tienen entradas diferente a la capa que está realizando la capa inicial. Se podría decir que cualquier RN se podría hacer `funcional`  pero no sería eficiente y complicaría mucho el código. A continuación se mostrará un ejemplo de una red funcional: 
 
-*[Poner LeNet funcional]*
+*[Poner link a LeNet funcional]*
 
-Para un mayor entendimiento del funcionamiento y sintaxis de <keras> se recomienda visitar el sitio web. 
+Para un mayor entendimiento del funcionamiento y sintaxis de [`keras`](https://keras.io/models/about-keras-models/) se recomienda visitar el sitio web. 
 
 # Ejemplos
 
