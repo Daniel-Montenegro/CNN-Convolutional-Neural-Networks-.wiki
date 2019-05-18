@@ -160,7 +160,12 @@ El `Dropout` es una forma de darle robustes a la RN. El `Dropout` consiste primo
 ![Dropout](https://qph.fs.quoracdn.net/main-qimg-94a1d5e149ab864bfa20ef7e5242777d.webp)
 
 ### Batch Normalization
-El batch normalization es uno de los procesos que debe estar presente en el análisis de datos en general. Este busca mejorar los resultados de los entrenamientos tratando de controlar el valor de la covarianza.
+
+El Batch Normalization (BN) es uno de los procesos que debe estar presente en el análisis de datos en general. Este busca mejorar los resultados de los entrenamientos tratando de controlar el valor de la covarianza. En las RN el BN se realiza por secciones o lotes, en los cuales se busca ajustar las medias y la covarianza de los valores de entrada en cada capa. 
+
+El BN se realiza sobre un conjunto de valores de entrada, a los cuales se normalizan de la siguiente manera:
+
+![BN](https://wikimedia.org/api/rest_v1/media/math/render/svg/b86d79237a838a54a669920e9a35b46564b3cbbf)
 
 
 ## Data Set y Train
