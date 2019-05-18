@@ -155,7 +155,7 @@ Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso 
 A continuación se mostraran diversas formas de contrarrestar este odioso problema:
 
 # Dropout 
-El `Dropout` es una forma de darle robustes a la RN. Este tiene como función darle una aleatoriedad a las redes que conectan entre capa; es decir `Dropout` "desconecta" 
+El `Dropout` es una forma de darle robustes a la RN. El cual consiste en darle una aleatoriedad a las neuronas que se entrenan en cada capa, cada vez que una capa va a calcular salidas, esta función dependiendo del porcentaje de neuronas en la capa entrene con las seleccionadas. `Dropout` permite así ahorrarse el problema de que la red esté memorizando los pesos.
 
 ## Data Set y Train
 
