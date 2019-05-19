@@ -197,4 +197,4 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 8 Bag
 9 Ankle boot 
 
-* ![fashion mnist](https://storage.googleapis.com/kaggle-datasets-images/2243/3791/9384af51de8baa77f6320901f53bd26b/dataset-cover.png) 
+* ![fashion mnist](https://appliedmachinelearning.files.wordpress.com/2018/12/Fashion_MNIST_samples-1.png?w=640) 
