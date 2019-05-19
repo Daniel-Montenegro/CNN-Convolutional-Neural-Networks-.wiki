@@ -98,17 +98,17 @@ Una capa convolucional realiza un filtrado a  cada  matriz que entra a la capa. 
 
 ![CNN ](https://mlnotebook.github.io/img/CNN/convSobel.gif)
 
-En ella se ve que el kernel es una matriz que solo deja pasar el valor más relevante que está dentro del tamaño del mismo kernel.
+En ella se ve que el kernel es una matriz que solo deja pasar el valor más relevante que está dentro del tamaño del mismo kernel, así reduciendo la dimensionalidad de la matriz resultante.
 
 * **Capa submuestreo (Pooling):**
-La capa se submuestreo se encarga básicamente en reducir de una forma gradual la dimensionalidad del valor de entrada. Esto se hace con el propósito de optimización en los calculos. Al igual que ocurre con la capa convolucional, esta capa también aplica un kernel que está definido por alguna función específica. El más conocido es el max-pooling, este lo que hace es tomar el valor mayor que encierra el kernel, como se ve en la siguiente imagen. Para que el cambio de dimensionalidad no sea tan brusco se tomo un kernel 2x2. 
+La capa se submuestreo se encarga básicamente en reducir de una forma gradual la dimensionalidad del valor de entrada. Esto se hace con el propósito de optimización en los calculos. Al igual que ocurre con la capa convolucional, esta capa también aplica un kernel que está definido por alguna función específica. El más conocido es el max-pooling, este se encarga de tomar el mayor valor que se encierra en el kernel, como se ve en la siguiente imagen. Para que el cambio de dimensionalidad no sea tan brusco se tomo un kernel 2x2. 
 
 ![Max-pooling](https://computersciencewiki.org/images/8/8a/MaxpoolSample2.png)
 
 * **Capa de conexión (Fully-connect):**
-La capa de conexión  es la ultima capa y es la responsable de dar el valor respuesta. Esta capa conecta cada neurona en ella con todos los valores repuesta de la capa anterior. 
+La capa de conexión  es la ultima capa y es la responsable de dar el valor respuesta. En ella se tiene una capa densa que se encarga de conectar todas las neuronas de la última capa a una sola, la cual es al responsable de dar la respuesta final. 
 
-Estas capas a su vez están acompañadas por otras capas o parámetros que ayudan a la hora de tener un buen resultado en el aprendizaje. Además algunos proporcionan robustes en el RN lo cual implica que en la misma no ocurra un *overfitting*.
+Estas capas a su vez están acompañadas por otras capas o parámetros que ayudan a tener un buen resultado en el aprendizaje. Estas capas adicionales pueden proporcionan una robustes en el RN, lo cual implica que en la misma no ocurra un *overfitting*.
 
 > Overfitting: Ocurre cuando después de un entrenamiento la red no aprende adecuadamente, o aprende pero los resultados que se compara con los datos de prueba no son comparables (entrena mal). Mas adelante se mostrará cómo mitigar este problema.
 
