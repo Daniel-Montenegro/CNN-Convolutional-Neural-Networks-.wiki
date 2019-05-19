@@ -186,9 +186,9 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 
 * **Fashion Mnist:** Es un data set que en vez de tener dígitos tiene imágenes de prendas de ropa, también tiene 10 tipos de prendas (labels). El tamaño de las imágenes es 28x28 dados en escala de grices las cuales están centradas y normalizadas. Al igual que Mnist contine 60000 imágenes para entrenamiento y 10000 para testear.
 >  Etiquetas:
- 0 T-shirt/top
- 1 Trouser
- 2 Pullover
+0 T-shirt/top
+1 Trouser
+2 Pullover
 3 Dress
 4 Coat
 5 Sandal
@@ -196,3 +196,5 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 7 Sneaker
 8 Bag
 9 Ankle boot 
+
+* ![fashion mnist](https://storage.googleapis.com/kaggle-datasets-images/2243/3791/9384af51de8baa77f6320901f53bd26b/dataset-cover.png) 
