@@ -180,5 +180,7 @@ Como resultados importantes del BN se tiene que reducen el cambio de la covarian
 
 Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos que permita una comparación adecuada. Para las CNN existe un conjunto de datos (data set) que varian dependiendo del tipo de red o del objetivo de la red. Los data set pueden ser obtenidos de forma libre o paga, `keras` dentro de sus aplicaciones contiene unaserie de data sets (Cifar10, Cifar100, Mnist, Fashion) los cuales son libres. Por otra parte amazon también cuenta con una gran cantidad de data set pero con costo. Hablemos un poco de los data set que conozco y he trabajo:
 
-* *Mnist:* 
+* **Mnist:** Es un data set qe contiene dígitos del 0 al 9, los cuales fueron escritos mano. Los datos fueron tomados por la empresa de correos de Estados Unidos. Los dígitos son números escritos por niños de escuela. Contiene 60000 imágenes para entrenamiento y 10000 para testear. 
+
+* ![Mnist example](https://upload.wikimedia.org/wikipedia/commons/2/27/MnistExamples.png)
 
