@@ -11,7 +11,7 @@ Las redes neuronales convolucionales (CCN) son una herramienta que busca reprodu
 Las CNN son inspiradas en las redes neuronales biológicas, en especial las neuronas que se encuentran en la corteza visual. Las redes neuronales (RN) artificial básicas están constituidas por inputs, outputs y capas:
 
 * El input es la señal de entrada, introduce los valores a las primeras capas que van hacer un aprendizaje. El input es la imagen que se desea identificar. 
-* Las Capas son las regiones donde se realiza el aprendizaje, son las que re escalan la imagen, particionan, selecciona, guardan y realizan el cálculo para el entrenamiento y posterior aprendizaje. Se denomina capa ocultas a las cuales están en el interior de la primera y última capa.
+* Las Capas son las regiones donde se realiza el aprendizaje, son las que re escalan la imagen, particionan, selecciona, guardan y realizan el cálculo para el entrenamiento y posterior aprendizaje. Se denomina capa ocultas a las cuales están en el interior de la capa de input y output.
 * El output es la señal de salida, es el resultado después del aprendizaje. 
 
 
