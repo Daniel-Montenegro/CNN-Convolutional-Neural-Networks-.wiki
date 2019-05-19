@@ -74,7 +74,7 @@ Cuando se agrupa una serie de perceptrones se obtiene una capa. Cada perceptron 
 
 ### Pesos 
 
-Los pesos son parámetros muy relevantes en el diseño de RN, como ya se mencionó anteriormente los pesos son los indicadores de importancia de cada entrada y de este depende el entrenamiento. El sentido de decir que una RN está siendo entrenada está basada en la idea de poder variar los pesos y "adaptarlos".  El entrenamiento o el aprendizaje que se realiza en una RN es la forma en como modificar los pesos de cada input para que de una respuesta espera. En la actualidad hay muchas formas de obtener pesos, los cuales se presentaran más adelante.
+Los pesos son parámetros muy relevantes en el diseño de RN, como ya se mencionó anteriormente los pesos son los indicadores de importancia de cada entrada y de este depende el entrenamiento. El sentido de decir que una RN está siendo entrenada está basada en la idea de poder variar los pesos y "adaptarlos".  El entrenamiento o el aprendizaje que se realiza en una RN es la forma en como modificar los pesos de cada input para que de una respuesta esperada. En la actualidad hay muchas formas de obtener pesos, los cuales se presentaran más adelante.
 
 ### Una idea burda de entrenamiento
 
@@ -95,7 +95,7 @@ Cómo se menciono anteriormente las CNNs se dividen en capas, donde la transfere
 * **Capa convolucional:**
 Una capa convolucional es un filtrado que se hace a una matriz de entrada. Este filtrado solo deja pasar los valores más relevantes, haciendo que la dimensión de los datos de entrada sea menor. Este filtrado se hace usando un kernel como se ve en la figura (...). **(explicar la imagen)** 
 
-*[Poner imagen del kernel para capa convolucional]*
+![CNN ](https://mlnotebook.github.io/img/CNN/convSobel.gif)
 
 
 * **Capa submuestreo (Pooling):**
@@ -203,3 +203,5 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 * ![fashion mnist](https://appliedmachinelearning.files.wordpress.com/2018/12/Fashion_MNIST_samples-1.png?w=640) 
 
 * **Cifar10:**
+
+## Calculo de los pesos
