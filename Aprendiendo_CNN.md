@@ -94,10 +94,11 @@ Que pasa ahora si ocurre lo contrario, que se entre un "9" y se detecte un "4", 
 Cómo se menciono anteriormente las CNNs se dividen en capas, donde la transferencia de información entre capas está dada por el valor de los pesos a cada valor de salida calculado por la capa anterior. 
 
 * **Capa convolucional:**
-Una capa convolucional es un filtrado que se hace a una matriz de entrada. Este filtrado solo deja pasar los valores más relevantes, haciendo que la dimensión de los datos de entrada sea menor. Este filtrado se hace usando un kernel como se ve en la figura (...). **(explicar la imagen)** 
+Una capa convolucional realiza un filtrado a  cada  matriz que entra a la capa. Este filtrado solo deja pasar los valores más relevantes, haciendo que la dimensión de los datos de entrada sea menor. Este filtrado se hace usando un kernel como se ve en la siguiente figura. 
 
 ![CNN ](https://mlnotebook.github.io/img/CNN/convSobel.gif)
 
+En ella se ve que el kernel es una matriz que solo deja pasar el valor más relevante que está dentro del tamaño del mismo kernel.
 
 * **Capa submuestreo (Pooling):**
 La capa se submuestreo se encarga básicamente en reducir de una forma gradual la dimensionalidad del valor de entrada. Esto se hace con el propósito de optimización en los calculos. Al igual que ocurre con la capa convolucional, esta capa también aplica un kernel que está definido por alguna función específica. El más conocido es el max-pooling, este lo que hace es tomar el valor mayor que encierra el kernel, como se ve en la siguiente imagen. Para que el cambio de dimensionalidad no sea tan brusco se tomo un kernel 2x2. 
