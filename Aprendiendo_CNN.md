@@ -78,15 +78,16 @@ Los pesos son parámetros muy relevantes en el diseño de RN, como ya se mencion
 
 ### Una idea burda de entrenamiento
 
-Basándonos en la idea de entrenar una RN que clasifica números escritos a mano del 0 al 9 tenemos lo siguiente. Al construir nuestra red tenemos que el dígito de entrada es un 4 pero la RN lo reconoce como un 9, entonces que es lo que se hace.
+Basándonos en la idea de entrenar una RN que clasifica números escritos a mano del 0 al 9. Supongamos que al construir nuestra red tenemos que el dígito de entrada es un 4 pero la RN lo reconoce como un 9, entonces que es lo que pasa y que se debe hacer:
 
-> Alguna de las las conexiones no está reconociendo bien la forma circular del "9", entonces lo que se puede hacer:
-Cuando se tiene redes que identifican números estas redes tienen capas que se encargan en detectar si la imagen de entrada tiene curvas o no. Entonces debe estar pasando que los pesos que están siendo asignados en esas entradas no están bien, de pronto se le da más importancia a las formas rectangulares y la solución sería asignar mayor peso a las otras, para así se pueda reconocer los números con curvas. Se le debe poner un cambio **ΔW**, como se muestra en la siguiente figura.
+* Lo que puede estar ocurriendo es que alguna de las las conexiones no está reconociendo bien la forma circular del "9", entonces lo que se puede hacer:
+
+  - Cuando se tiene redes que identifican números, estas redes tienen en su interior capas que se encargan de detectar si la imagen de entrada tiene curvas o no. Entonces en nuestro problema posiblemente debe estar pasando que los pesos que están siendo asignados en esas entradas no son los apropiados, de pronto se le da más importancia a las formas rectangulares. La posible solución sería asignar mayor peso a las neuronas que detectan formas curvas, para así se pueda reconocer los números con curvas. Se le debe poner un cambio **ΔW**, como se muestra en la siguiente figura.
 
 ![aprendizaje_primera_idea](http://neuralnetworksanddeeplearning.com/images/tikz8.png)
 imagen tomada de (http://neuralnetworksanddeeplearning.com/chap1.html)
 
-Que pasa ahora si ocurre lo contrario, que se entre un "9" y se detecte un "4", debe haber un problema de nuevo con las capas o neuronas que reconocen las rectas y por tanto debo cambiar los pesos. Entonces ¿ cómo hago para poder hacer que la misma red obtenga los pesos adecuados para saber si el dígito tiene curva o no ? Está es el problema que dio surgimiento al entrenamiento o aprendizaje, hacer que la misma estructura reconozca que peso deba tomar o no para poder dar con el resultado esperado. Más adelante se mostraran los métodos y cómo funciona el calculo de los pesos en las redes.
+Que pasa ahora si ocurre lo contrario, que se entre un "9" y se detecte un "4", debe haber un problema de nuevo con las capas o neuronas que reconocen las rectas y por tanto debo cambiar los pesos. Entonces ¿ cómo hago para poder hacer que la misma red obtenga los pesos adecuados para saber si el dígito tiene curva o no ? Este es el problema que da pie al entrenamiento o aprendizaje, hacer que la misma estructura reconozca que peso deba tomar o no para poder dar con el resultado esperado. Más adelante se mostraran los métodos y cómo funciona el calculo de los pesos en las redes.
 
 ### Partes de una CNN
 
