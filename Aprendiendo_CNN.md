@@ -66,13 +66,11 @@ donde *__w__* indica la matriz de pesos, *__x__* los inputs y *b* el sesgo (bias
 
 El output además está determinado por otro parámetro el cual es conocido como el sesgo (*bias*) o el valor límite *b*. Este se puede entender como una cota que yo le asigno al perceptron a la hora de mostrar output, es como un parámetro de control. 
 
-**Poner una imagen... **
-
 Como se mostró en la figura [Perceptron]() **Organizar las referencias**
 
 Cuando se agrupa una serie de perceptrones se obtiene una capa. Cada perceptron puede estar conectado a cada salida de la capa anterior (red densa), o se puede asociar una conexión específica para cada perceptron. Esto depende de la necesidades de la red. Algo que se debe visualizar en las RN es su estructura secuencial, la complejidad del problema que se quiera solucionar implicará romper con ello, haciendo que el proceso de entrenamiento tenga que devolverse hacia capas de atrás y adelante (estructura funcional) rompiendo el concepto de secuencial. 
 
-(imagen)
+![Red recurrente](https://developer.ibm.com/developer/articles/cc-cognitive-recurrent-neural-networks/images/figure2.png)
 
 ### Pesos 
 
