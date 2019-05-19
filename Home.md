@@ -8,7 +8,7 @@ En este wiki se pretende mostrar los pasos requeridos en el proceso de enseñanz
 
 Las redes neuronales convolucionales (CCN) son una herramienta que busca reproducir los análisis y decisiones que puede tomar el cerebro humano. Se basa en poder detectar dígitos y figuras. 
 
-Las CNN son inspiradas en las redes neuronales biológicas, en las neuronas que se encuentran en la corteza visual. Las redes neuronales (RN) artificial básicas están constituidas por inputs, autputs y capas:
+Las CNN son inspiradas en las redes neuronales biológicas, en especial las neuronas que se encuentran en la corteza visual. Las redes neuronales (RN) artificial básicas están constituidas por inputs (valores de entrada), outputs (valores de salida) y capas:
 
 * El input es la señal de entrada, introduce los valores a las primeras capas que van hacer un aprendizaje. El input es la imagen que se desea identificar. 
 * Las Capas son las regiones donde se realiza el aprendizaje, son las que re escalan la imagen, particionan, selecciona y guardan y realizan el cálculo para el entrenamiento y posterior aprendizaje. Se conoce un tipo de capas que se denominan capas ocultas las cuales solo indican que están en el interior de la primera y última capa.
