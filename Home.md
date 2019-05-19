@@ -1,8 +1,8 @@
 # **Aprendiendo CCN desde cero.**
 
-En este wiki se pretende mostrar los pasos en el proceso de aprendizaje del machine y deep learning (ML y DL), dirigidos a las CNNs. Los pasos que se mencionan indican los temas, lecturas y actividades realizadas. Por tanto se quiere brindar herramientas que ofrezcan un camino más "ligero" y optimo el cual repercuda en un proceso de aprendizaje cómodo y dirigido a este tema en especial.
+En este wiki se pretende mostrar los pasos requeridos en el proceso de enseñanza del machine y deep learning (ML y DL), dirigido al desarrollo y comprensión de las  CNNs. Los pasos que se mencionaran indican los temas, lecturas y actividades realizadas para dicho aprendizaje. Por tanto se quiere brindar herramientas que ofrezcan un camino más "ligero" y optimo, el cual repercuda en un proceso de aprendizaje cómodo y dirigido a este tema en especial.
 
-*Palabras claves:  CNN, machine learning, deep learning, convolución, pooling, perceptron, red neuronal.*
+*Palabras claves:  CNN, machine learning, deep learning, convolución, pooling, perceptron, red neuronal, overfitting.*
 
 ## Introducción
 
@@ -198,3 +198,5 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 9 Ankle boot 
 
 * ![fashion mnist](https://appliedmachinelearning.files.wordpress.com/2018/12/Fashion_MNIST_samples-1.png?w=640) 
+
+* **Cifar10:**
