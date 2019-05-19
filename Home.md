@@ -23,11 +23,11 @@ De una forma muy primordial se toma que una neurona se asemeja a perceptron, en 
 
 Los procesos de aprendizaje se pueden dividir en aprendizaje supervisado y no supervisado. 
 
-> Aprendizaje supervisado: Este aprendizaje se basa en poder predecir un resultado a partir de unos datos y una serie de respuestas que sirven de testeo y de ejemplo. 
+> Aprendizaje supervisado: Este aprendizaje se basa en poder predecir el mejor resultado a partir de unos datos de entrada y una serie de datos de testeo que sirven como ejemplo los cuales permiten dar una mejor respuesta. 
 
-> Aprendizaje no supervisado: 
+> Aprendizaje no supervisado: A diferencia del aprendizaje supervisado este tipo de aprendizaje no tiene información y conocimiento a priori. Es capaz de dar un resultado solo a partir de los datos de entrada.
 
-Las CNNs son arquitecturas que presentan un aprendizaje no supervisado. presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otro caracter especial es submuestreo, que por medio de aplicar un kernel se reduce el tamaño de la matriz de datos (más adelante se explica que es una matriz y porque se usan). 
+Las CNNs son arquitecturas que presentan un aprendizaje tanto supervisado como no supervisado, dependiendo de la red. Presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos (imágenes que a su vez se pueden representar como una matriz) que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otro carácter especial es el submuestreo, el cual se basa en aplicar un kernel reduce el tamaño de la matriz de datos. 
 
 En teoría las CCN son un estudio de "ensayos", de tantear como y cual sería la forma en la cual se reduce el error del entrenamiento. Esto a pesar de que haya una teoría robusta de su funcionamiento. El resultado final de un entrenamiento en una red neuronal (RN) va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
 
