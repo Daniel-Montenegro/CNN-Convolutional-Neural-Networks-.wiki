@@ -43,7 +43,7 @@ En este sección mostraremos las partes fundamentales de CCN y como funciona, pe
 
 ## Estructura CNNs
 
-En búsqueda desenmarañar las partes de una CNN miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas
+En búsqueda desenmarañar la arquitectura de las CNN, miremos primero las partes más externas. Como parte importante están las capas "ocultas" que está constituidas principalmente por tres tipos de capas:
 
 > Capas convolucionales: Aplica un kernel a los datos de entrada (input) con el objetivo de tomar las señales más relevantes. 
 
@@ -51,7 +51,7 @@ En búsqueda desenmarañar las partes de una CNN miremos primero las partes más
 
 > Capas (Fully-Connected): Es la capa encargada de conectar todos los outputs de las capas anteriores a ella y asigna el puntaje a cada output a partir de una función de activación que dará como resultado la clasificación.
 
-Mirar Imagen (......)
+![CNN scheme general](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Typical_cnn.png/614px-Typical_cnn.png)
 
 Ahora nos podemos preguntar de que manera están constituidas las capas y cómo es que funcionan.
 
