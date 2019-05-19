@@ -110,11 +110,9 @@ La capa de conexión  es la ultima capa y es la responsable de dar el valor resp
 
 Estas capas a su vez están acompañadas por otras capas o parámetros que ayudan a tener un buen resultado en el aprendizaje. Estas capas adicionales pueden proporcionan una robustes en el RN, lo cual implica que en la misma no ocurra un *overfitting*.
 
-> Overfitting: Ocurre cuando después de un entrenamiento la red no aprende adecuadamente, o aprende pero los resultados que se compara con los datos de prueba no son comparables (entrena mal). Mas adelante se mostrará cómo mitigar este problema.
-
 ## Primeros pasos en el diseño de RN y CNN
 
-# Keras
+### Keras
 
 [Keras API](https://keras.io/) es una herramienta fenomenal escrita en código `python`. Esta librería se encarga de diseñar contenido que permite crear RN profundas de alto nivel de una manera "sencilla", permitiendo correr [TensorFlow](https://www.tensorflow.org/learn), [MXNET](https://mxnet.apache.org/versions/master/faq/index.html), [Theano](http://deeplearning.net/software/theano/). 
 Keras se enfoca en que la sintaxis de los códigos sea lo más sencillo posible.
