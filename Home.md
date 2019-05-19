@@ -29,10 +29,7 @@ Los procesos de aprendizaje se pueden dividir en aprendizaje supervisado y no su
 
 Las CNNs son arquitecturas que presentan un aprendizaje tanto supervisado como no supervisado, dependiendo de la red. Presentan una mayor eficiencia que el otro tipo de redes. La eficiencia y poder de las CNN viene de aplicar capas convulacionales, esto en cristiano quiere decir que aplica un kernel a los datos (imágenes que a su vez se pueden representar como una matriz) que pasan por esa capa extrayendo los valores más relevantes de los datos (ver cap capas convolucionales). Otro carácter especial es el submuestreo, el cual se basa en aplicar un kernel reduce el tamaño de la matriz de datos. 
 
-En teoría las CCN son un estudio de "ensayos", de tantear como y cual sería la forma en la cual se reduce el error del entrenamiento. Esto a pesar de que haya una teoría robusta de su funcionamiento. El resultado final de un entrenamiento en una red neuronal (RN) va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
-
-En este escrito se mostraran los temas siguiendo un proceso evolutivo en la dificultad a la hora de realizar un aprendizaje, como primera parte se hablara sobre el reconocimiento de dígitos escritos a mano los cuales no presentan una abstración muy alta, posteriormente la detección de objetos puntuales y finalmente la detección y clasificación de una gran variedad de objetos comunes (Carros, perros, personas, sillas, etc).
-
+En teoría las CCN son un estudio de "ensayos", de tantear cómo y cuál sería la forma de reducir el error del entrenamiento y obtener un buen resultado. Sin dejar de lado de que existe una teoría robusta del  funcionamiento de este tipo de redes. El resultado final de un entrenamiento en una red neuronal (RN) va depender de una gran variedad de parámetros (activación, optimización, perdida, etc), cuya selección y ubicación en la red podrá mejorar o empeorar el resultado final.
 
 
 # Construyendo una CNN
