@@ -62,7 +62,7 @@ Como ya se mencionó, el perceptron es una unidad que a partir de un conjunto de
 
 ![perceptron ](https://wikimedia.org/api/rest_v1/media/math/render/svg/c27b30e07934b4fc8f346ec6fafd5b077d0d4efc) 
 
-donde *w* indica la matriz de pesos, *x* los inputs y *u* el sesgo (bias) definido por uno.
+donde *__w__* indica la matriz de pesos, *__x__* los inputs y *b* el sesgo (bias) definido por uno.
 
 El output además está determinado por otro parámetro el cual es conocido como el sesgo (*bias*) o el valor límite *b*. Este se puede entender como una cota que yo le asigno al perceptron a la hora de mostrar output, es como un parámetro de control. 
 
