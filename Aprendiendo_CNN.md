@@ -122,7 +122,7 @@ Keras esta diseñado de una manera tal que uno define un `modelo` y a este se le
 
 Keras permite diseñar RN de forma secuencial y funcional. 
 
-> Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma ordenada, como una "`secuencia`". En queras la forma de decir que se va usar una RN `Secuencial` es definiendo el `modelo`, un ejemplo es la red `VGG16`. Para poder hacernos una idea miremos el siguiente código:
+> Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma consecutiva en el orden en que se agregan las capas, como una "`secuencia`". En keras la forma de decir que se va usar una RN `Secuencial` es definiendo el `modelo = Secuencial()`, un ejemplo es la red `VGG16`. Para poder hacernos una idea miremos el siguiente código:
 
 *[Poner el código de regresión lineal]*
 
