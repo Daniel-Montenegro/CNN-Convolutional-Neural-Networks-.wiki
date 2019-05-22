@@ -204,6 +204,6 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 
 * **[Cifar10](https://www.cs.toronto.edu/~kriz/cifar.html):** Es el data set escogido para redes Un poco más complejas que LeNet, Esta cuanta con 60000 imágenes a color (RGB) las cuales tienen un tamaño 32x32, además se tienen diez tipos de objetos (etiquetas o clases). De este número de imágenes 50000 son para entrenar y 10000 para testear. Este data set puede ser cargado desde `keras` (`from keras.datasets import cifar10`). 
 
-![Cifar10](https://www.cs.toronto.edu/~kriz/cifar-10-sample/cat5.png)
+![Cifar10](https://cdn-images-1.medium.com/max/1200/1*SZnidBt7CQ4Xqcag6rd8Ew.png)
 
 ## Calculo de los pesos
