@@ -143,7 +143,7 @@ Para un mayor entendimiento del funcionamiento y sintaxis de [`keras`](https://k
 
 El reconocimiento de imágenes es un problema fundamental en los procesos de ML y DL. Lo que se hace generalmente en las CNN es clasificar imágenes y si es posible decir a que se parece. En este trabajo se mostrar una construcción evolutiva, yendo en dirección de aumentar la complejidad y poder resolver problemas más difíciles. Cómo primera parte se mostrará la elaboración de un CNN que detecte dígitos, la cual sera LeNet-5 que es conocido como el "hola mundo" en las CNNs. Después, necesidad de poder reconocer formas y objetos en imágenes nos permitirá mostrar la siguiente CNN, la cual es más compleja en comparación con LeNet-5. Dicha CNN es VGG. 
 
-* **LeNet-5:**
+* **LeNet-5:** Es una CNN de naturaleza secuencial (se puede construir como funcional), diseñada especialmente para la detección de números escritos a mano. ...
 
 * **VGG:**
 
