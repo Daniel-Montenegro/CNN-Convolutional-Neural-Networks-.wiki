@@ -145,6 +145,8 @@ El reconocimiento de imágenes es un problema fundamental en los procesos de ML 
 
 * **LeNet-5:** Es una CNN de naturaleza secuencial (se puede construir como funcional), diseñada especialmente para la detección de números escritos a mano. ...
 
+![LeNet-5](https://cdn-images-1.medium.com/max/2400/1*1TI1aGBZ4dybR6__DI9dzA.png)
+
 * **VGG:**
 
 
