@@ -155,16 +155,16 @@ Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso 
 
 ![Overfitting](http://www.cs.us.es/~fsancho/images/2016-12/overfitting.jpg)
 
-A continuación se mostraran diversas formas de contrarrestar este odioso problema:
+A continuación se mostraran diversas formas de contrarrestar este odioso problema y darle más robustez a nuestra RN:
 
 ### Dropout 
-El `Dropout` es una forma de darle robustes a la RN. El `Dropout` consiste primordialmente en darle una aleatoriedad al número de neuronas que se entrenan en cada capa. Esta función excluye una catidad de neuranas en la capa seleccionada, donde el número de neuronas excluidas viene dada por una probabilidad *p*, los entrenamientos solo se realizan con las neuronas no seleccionadas, ver siguiente figura. `Dropout` permite así ahorrarse el problema de que la red esté memorizando los pesos y adaptandose a un conjunto de datos en particular.
+El `Dropout` es una forma de darle robustes a la RN. El `Dropout` consiste primordialmente en darle una aleatoriedad al número de neuronas que se entrenan en cada capa. Esta función excluye una cantidad de neuranas en la capa seleccionada, donde el número de neuronas excluidas viene dada por una probabilidad *p*, los entrenamientos solo se realizan con las neuronas no seleccionadas, ver siguiente figura. `Dropout` permite así ahorrarse el problema de que la red esté memorizando los pesos y adaptándose a un conjunto de datos en particular.
 
 ![Dropout](https://qph.fs.quoracdn.net/main-qimg-94a1d5e149ab864bfa20ef7e5242777d.webp)
 
 ### Batch Normalization
 
-El Batch Normalization (BN) es uno de los procesos que debe estar presente en el análisis de datos en general. Este busca mejorar los resultados de los entrenamientos tratando de controlar el valor de la covarianza. En las RN el BN se realiza por secciones o lotes, en los cuales se busca ajustar las medias y la covarianza de los valores de entrada en cada capa. 
+El Batch Normalization (BN) es uno de los procesos que deben tener presente en el análisis de datos en general. Este busca mejorar los resultados de los entrenamientos tratando de controlar el valor de la covarianza. En las RN el BN se realiza por secciones o lotes, en los cuales se busca ajustar las medias y la covarianza de los valores de entrada en cada capa. 
 
 El BN se realiza sobre un conjunto de *k* valores de entrada, a los cuales se normalizan cada valor de la siguiente manera:
 
@@ -181,9 +181,9 @@ Como resultados importantes del BN se tiene que reducen el cambio de la covarian
 
 ## Data Set
 
-Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos que permita una comparación adecuada. Para las CNN existe un conjunto de datos (data set) que varian dependiendo del tipo de red o del objetivo de la red. Los data set pueden ser obtenidos de forma libre o paga, `keras` dentro de sus aplicaciones contiene unaserie de data sets (Cifar10, Cifar100, Mnist, Fashion) los cuales son libres. Por otra parte amazon también cuenta con una gran cantidad de data set pero con costo. Hablemos un poco de los data set que conozco y he trabajo:
+Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos que permita una comparación adecuada. Para las CNN existe un conjunto de datos (data set) que varían dependiendo del tipo de red o del objetivo de la red. Los data set pueden ser obtenidos de forma libre o paga, `keras` dentro de sus aplicaciones contiene una serie de data sets (Cifar10, Cifar100, Mnist, Fashion) los cuales son libres. Por otra parte amazon también cuenta con una gran cantidad de data set pero con costo. Hablemos un poco de los data set que conozco y he trabajo:
 
-* **[Mnist](http://yann.lecun.com/exdb/mnist/):** Es un data set qe contiene dígitos del 0 al 9, los cuales fueron escritos mano. Los datos fueron tomados por la empresa de correos de Estados Unidos. Los dígitos son números escritos por niños de escuela. Contiene 60000 imágenes para entrenamiento y 10000 para testear, todas ellas centradas y normalizadas. Mnist es el primer data set que debería enfrentarse las personas cuando están aprendiendo sobre ML, el cual es usado en la CCN `LeNet-5`. Este data set puede ser cargado desde `keras` (`from keras.datasets import mnist`)
+* **[Mnist](http://yann.lecun.com/exdb/mnist/):** Es un data set que contiene dígitos del 0 al 9, los cuales fueron escritos mano. Los datos fueron tomados por la empresa de correos de Estados Unidos. Los dígitos son números escritos por niños de escuela. Contiene 60000 imágenes para entrenamiento y 10000 para testear, todas ellas centradas y normalizadas. Mnist es el primer data set que debería enfrentarse las personas cuando están aprendiendo sobre ML, el cual es usado en la CCN `LeNet-5`. Este data set puede ser cargado desde `keras` (`from keras.datasets import mnist`)
 
 * ![Mnist example](https://upload.wikimedia.org/wikipedia/commons/2/27/MnistExamples.png)
 
@@ -203,5 +203,7 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 * ![fashion mnist](https://appliedmachinelearning.files.wordpress.com/2018/12/Fashion_MNIST_samples-1.png?w=640) 
 
 * **[Cifar10](https://www.cs.toronto.edu/~kriz/cifar.html):** Es el data set escogido para redes Un poco más complejas que LeNet, Esta cuanta con 60000 imágenes a color (RGB) las cuales tienen un tamaño 32x32, además se tienen diez tipos de objetos (etiquetas o clases). De este número de imágenes 50000 son para entrenar y 10000 para testear. Este data set puede ser cargado desde `keras` (`from keras.datasets import cifar10`). 
+
+![Cifar10](https://www.cs.toronto.edu/~kriz/cifar-10-sample/cat5.png)
 
 ## Calculo de los pesos
