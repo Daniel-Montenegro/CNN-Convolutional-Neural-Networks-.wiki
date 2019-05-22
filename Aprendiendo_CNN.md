@@ -165,7 +165,7 @@ La arquitectura se puede observar en la siguiente imagen.
 * [LeNet-5 con ruido](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5-with-noise.ipynb) (*Este ejemplo contempla la introducción de ruido aleatorio en las imágenes*)
 
 
-* **VGG:**
+* **VGG16:**Ha diferencia de LeNet VGG16 es una RN más compleja, contiene más capas convolucionales pero tiene el mismo número de clases (son 10 tipos de objetos). Al tener imágenes en RGB se debe.....
 
 ![VGG-16](https://neurohive.io/wp-content/uploads/2018/11/vgg16-1-e1542731207177.png)
 
