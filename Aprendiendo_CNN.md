@@ -36,7 +36,7 @@ En teoría las CCN son un estudio de "ensayos", de tantear cómo y cuál sería 
 
 Lo primero que se debe tener claro es conocer cómo está constituido una RN, indagar por sus componentes y las funciones que cada una de ellas. En el proceso se comenzó con una red muy sencilla que hacía regresiones lineales, después se planteo poder clasificar una serie puntos en el espacio, donde el objetivo era decir que puntos estaban por encima y por debajo de una función gaussiana en 3D. Posteriormente se empezó a trabajar ya con CCN básicos (LeNet-5 y VGG).
 
-> En el siguiente link se pueden observar las redes que se han construido ([Repositorio_Ejemplos](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-)).
+> En el siguiente link se puede observar las redes que se han construido ([Repositorio_Ejemplos](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-)).
 
 En este sección mostraremos las partes fundamentales de CCN y como funciona, permitiendo desarrollar una idea general para la construcción de una RN básica. Además se mostraran los parámetros más relevantes que se usan en las RN de identificación de dígitos e imágenes.
 
@@ -124,6 +124,46 @@ Keras permite diseñar RN de forma secuencial y funcional.
 
 > Una RN `Secuencial` es aquella que está constituida de una forma lineal, los cálculos y procesos en las capas se realizan de una forma consecutiva en el orden en que se agregan las capas, como una "`secuencia`". En keras la forma de decir que se va usar una RN `Secuencial` es definiendo el `modelo = Secuencial()`, un ejemplo es la red `VGG16`. Para poder hacernos una idea miremos el siguiente código:
 
+#### Mi primer código en `keras`
+```
+#Primero carguemos el modelo con el que vamos a trabajar 
+from keras.models import Sequential
+
+model = Sequential()         #definomos el modelo
+
+#Cargamos posteriormente las capas que se van usar
+from keras.layers import Dense
+
+#Como queremos construir la red agreguemos las capas con .add()
+
+model.add(Dense(units=64, activation='relu', input_dim=100)) 
+"""
+Se agrega una capa densa, con uan funcion de activacion 'relu'
+El numero de unidades de salida de la capa es 64 y de entrada 100
+"""
+model.add(Dense(units=10, activation='softmax')) 
+"""
+Esta capa densa funciona tiene como funcion de activacion 'softmax', usada
+principalmente en la capa final que da el valor final para la clase
+Tiene una salida de 10 unidades osea que se tiene 10 clases para clasificar
+"""
+#Como ya se termino la red se procede a compilarla, para ello se usa .complile()
+model.compile(loss='categorical_crossentropy',
+              optimizer='sgd',
+              metrics=['accuracy'])
+"""
+Se debe explicar
+"""
+#Despues de compilar se debe entrenar la red, para ello se usa .fit()
+model.fit(x_train, y_train, epochs=5, batch_size=32)
+"""
+Falta explicar lo de x_train y y_train
+"""
+#y por ultimo miramos la prediccion con .predict y mirar la puntuacion del entrenamiento
+#con .evaluate()
+classes = model.predict(x_test, batch_size=128)
+score = model.evaluate(x_test, y_test, verbose=0)
+```
 *[Poner el código de regresión lineal]*
 
 > Cuando se desea construir RN más complejas y de mejor rendimiento se usan RN funcionales. Estas a diferencia de las `Secuenciales` permite que en entrenamiento o cálculos pueda saltarse capas o tomar capas que se entrenan o tienen entradas diferente a la capa que está realizando la capa inicial. Se podría decir que cualquier RN se podría hacer `funcional`  pero no sería eficiente y complicaría mucho el código. A continuación se mostrará un ejemplo de una red funcional: 
