@@ -183,7 +183,7 @@ Como resultados importantes del BN se tiene que reducen el cambio de la covarian
 
 Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos que permita una comparación adecuada. Para las CNN existe un conjunto de datos (data set) que varian dependiendo del tipo de red o del objetivo de la red. Los data set pueden ser obtenidos de forma libre o paga, `keras` dentro de sus aplicaciones contiene unaserie de data sets (Cifar10, Cifar100, Mnist, Fashion) los cuales son libres. Por otra parte amazon también cuenta con una gran cantidad de data set pero con costo. Hablemos un poco de los data set que conozco y he trabajo:
 
-* **[Mnist](http://yann.lecun.com/exdb/mnist/):** Es un data set qe contiene dígitos del 0 al 9, los cuales fueron escritos mano. Los datos fueron tomados por la empresa de correos de Estados Unidos. Los dígitos son números escritos por niños de escuela. Contiene 60000 imágenes para entrenamiento y 10000 para testear, todas ellas centradas y normalizadas. Mnist es el primer data set que debería enfrentarse las personas cuando están aprendiendo sobre ML, el cual es usado en la CCN `LeNet-5`.
+* **[Mnist](http://yann.lecun.com/exdb/mnist/):** Es un data set qe contiene dígitos del 0 al 9, los cuales fueron escritos mano. Los datos fueron tomados por la empresa de correos de Estados Unidos. Los dígitos son números escritos por niños de escuela. Contiene 60000 imágenes para entrenamiento y 10000 para testear, todas ellas centradas y normalizadas. Mnist es el primer data set que debería enfrentarse las personas cuando están aprendiendo sobre ML, el cual es usado en la CCN `LeNet-5`. Este data set puede ser cargado desde `keras` (`from keras.datasets import mnist`)
 
 * ![Mnist example](https://upload.wikimedia.org/wikipedia/commons/2/27/MnistExamples.png)
 
@@ -202,6 +202,6 @@ Para poder realizar un buen aprendizaje es necesario un buen conjuto de datos qu
 
 * ![fashion mnist](https://appliedmachinelearning.files.wordpress.com/2018/12/Fashion_MNIST_samples-1.png?w=640) 
 
-* **Cifar10:**
+* **[Cifar10](https://www.cs.toronto.edu/~kriz/cifar.html):** Es el data set escogido para redes Un poco más complejas que LeNet, Esta cuanta con 60000 imágenes a color (RGB) las cuales tienen un tamaño 32x32, además se tienen diez tipos de objetos (etiquetas o clases). De este número de imágenes 50000 son para entrenar y 10000 para testear. Este data set puede ser cargado desde `keras` (`from keras.datasets import cifar10`). 
 
 ## Calculo de los pesos
