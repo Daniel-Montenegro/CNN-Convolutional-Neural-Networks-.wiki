@@ -141,9 +141,9 @@ Para un mayor entendimiento del funcionamiento y sintaxis de [`keras`](https://k
 
 ## Reconocimiento de dígitos y imágenes
 
-El reconocimiento de imágenes es un problema fundamental en los procesos de ML y DL. Lo que se hace generalmente en las CNN es clasificar imágenes y si es posible decir a que se parece. En este trabajo se mostrar una construcción evolutiva, yendo hacia la complejidad y poder resolver problemas más difíciles. Cómo primera parte se mostrará la elaboración de un CNN que detecte dígitos, la cual sera LeNet-5 que es conocido como el "hola mundo" en las CNNs. Después se la necesidad de poder reconocer formas y objetos en imágenes permitirá mostrar la siguiente CNN, la cual es más compleja en comparación con LeNet-5, esta es VGG. 
+El reconocimiento de imágenes es un problema fundamental en los procesos de ML y DL. Lo que se hace generalmente en las CNN es clasificar imágenes y si es posible decir a que se parece. En este trabajo se mostrar una construcción evolutiva, yendo en dirección de aumentar la complejidad y poder resolver problemas más difíciles. Cómo primera parte se mostrará la elaboración de un CNN que detecte dígitos, la cual sera LeNet-5 que es conocido como el "hola mundo" en las CNNs. Después, necesidad de poder reconocer formas y objetos en imágenes nos permitirá mostrar la siguiente CNN, la cual es más compleja en comparación con LeNet-5. Dicha CNN es VGG. 
 
-* **LeNet:**
+* **LeNet-5:**
 
 * **VGG:**
 
@@ -151,7 +151,7 @@ El reconocimiento de imágenes es un problema fundamental en los procesos de ML 
 
 ## ¿ Cómo lidiar con el overfitting ?
 
-Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso es de vital importancia conocer y saber como mitigar su impacto. El overfitting como se ha mencionado se basa en que la RN no aprende de una manera correcta, donde para un conjunto de datos puese ajustar muy estrechamente ese conjunto de datos, pero cuando va ajustar otro conjunto de datos se basa en el ajuste anterior y por tanto no realiza un ajuste adecuado. Esto puede ocurrir porque la RN se memoriza los pesos para una imagen en partticular (los pesos quedan alamcenados en el kernel de python) y usarlos posteriormente para otro tipo de imagen, lo cual mostrará una respuesta incorrecta. [revisar]
+Este es uno de los mayores problemas en el aprendizaje de cualquier RN, por eso es de vital importancia conocer y saber como mitigar su impacto. El overfitting se da cuando en la RN no se tiene aprendizaje correcto, donde para un conjunto de datos puede ajustar muy estrechamente, pero cuando va ajustar otro conjunto de datos se basa en el ajuste anterior de una manera muy igual y por tanto no realiza un ajuste adecuado. Esto puede ocurrir porque la RN se memoriza los pesos de una imagen o capa en particular (los pesos quedan almacenados en el kernel de python) y al usarlos posteriormente para otro tipo de imagen o la posterior capa mostrará una respuesta incorrecta. [revisar]
 
 ![Overfitting](http://www.cs.us.es/~fsancho/images/2016-12/overfitting.jpg)
 
