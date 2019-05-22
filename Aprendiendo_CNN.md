@@ -158,6 +158,13 @@ La arquitectura se puede observar en la siguiente imagen.
 
 ![LeNet-5](https://cdn-images-1.medium.com/max/2400/1*1TI1aGBZ4dybR6__DI9dzA.png)
 
+**Ejemplos -> **
+
+* [LeNet-5](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5.ipynb)
+
+* [LeNet-5 con ruido](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5-with-noise.ipynb) (*Este ejemplo contempla la introducción de ruido aleatorio en las imágenes*)
+
+
 * **VGG:**
 
 ![VGG-16](https://neurohive.io/wp-content/uploads/2018/11/vgg16-1-e1542731207177.png)
@@ -221,3 +228,4 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 ![Cifar10](https://cdn-images-1.medium.com/max/1200/1*SZnidBt7CQ4Xqcag6rd8Ew.png)
 
 ## Calculo de los pesos
+***
