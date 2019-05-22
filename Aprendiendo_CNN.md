@@ -158,7 +158,7 @@ La arquitectura se puede observar en la siguiente imagen.
 
 ![LeNet-5](https://cdn-images-1.medium.com/max/2400/1*1TI1aGBZ4dybR6__DI9dzA.png)
 
-**Ejemplos -> **
+ __Ejemplos__ 
 
 * [LeNet-5](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5.ipynb)
 
