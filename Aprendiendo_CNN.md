@@ -149,6 +149,7 @@ El reconocimiento de imágenes es un problema fundamental en los procesos de ML 
 
 * **VGG:**
 
+![VGG-16](https://neurohive.io/wp-content/uploads/2018/11/vgg16-1-e1542731207177.png)
 
 
 ## ¿ Cómo lidiar con el overfitting ?
