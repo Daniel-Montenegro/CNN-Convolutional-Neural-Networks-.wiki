@@ -269,3 +269,6 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 
 ## Calculo de los pesos
 ***
+El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el gradient descent
+
+### Backpropagation 
