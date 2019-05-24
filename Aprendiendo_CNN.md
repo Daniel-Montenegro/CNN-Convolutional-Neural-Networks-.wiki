@@ -269,6 +269,8 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 
 ## Calculo de los pesos
 ***
-El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el gradient descent
+El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el **gradient descent**, el cual consiste en minimizar la función de costo. En resumidas palabras el **gradient descent** es encontrar los pesos para el cual la función de costo es mínima.
+
+
 
 ### Backpropagation 
