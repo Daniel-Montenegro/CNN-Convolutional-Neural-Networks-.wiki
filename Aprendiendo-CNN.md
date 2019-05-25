@@ -283,5 +283,5 @@ La gráfica anterior nos muestra cómo es el proceso para obtener los pesos ópt
 
 ### Backpropagation 
 
-El Backpropagation (BP) es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optima de control. La cual hace uso del termino multiplicadores de Lagrange y es el método matemático usado para describir el BP. 
+El Backpropagation (BP) es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optima de control. La cual hace uso del termino multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
 
