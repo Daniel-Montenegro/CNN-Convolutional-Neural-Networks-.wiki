@@ -279,7 +279,7 @@ donde ŷ es el valor predecido, y es el valor esperado y m es el número de ejem
 
 ![Gradient Descent](https://cdn-images-1.medium.com/max/1600/1*UUHvSixG7rX2EfNFTtqBDA.gif)
 
-La gráfica anterior nos muestra cómo se debe calcular *gradient descent* y es a partir del calculo de la derivada en cada punto. El mínimo de la función de costo se puede obtener a partir de igualar a cero la derivada de la función de costo.
+La gráfica anterior nos muestra cómo se debe calcular *gradient descent* y es a partir del calculo de la derivada en cada punto. El mínimo de la función de costo se puede obtener a partir de igualar a cero la derivada de la función de costo. [escribir mejor...]
 
 ### Backpropagation 
 
