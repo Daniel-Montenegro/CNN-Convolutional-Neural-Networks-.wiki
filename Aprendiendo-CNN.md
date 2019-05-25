@@ -269,8 +269,14 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 
 ## Calculo de los pesos
 ***
-El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el **gradient descent**, el cual consiste en minimizar la función de costo. En resumidas palabras el **gradient descent** es encontrar los pesos para el cual la función de costo es mínima.
+El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el **gradient descent**, el cual consiste en minimizar la función de costo. En resumidas palabras el objetivo del **gradient descent** es encontrar los pesos para el cual la función de costo es mínima.
 
+Por lo general la función de costo se define como el error asociado en el entrenamiento, y se define de la siguiente manera para el Mean Squared Error :
 
+![Funtion cost](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMREy6afPTTTdHTv89hRfqy_B4pFrVlD6_voYdq_66bEobT5AUGQ)
+
+donde ŷ es el valor predecido, y es el expected value y m es el número de ejemplos del dataset 
+
+![Gradient Descent](https://cdn-images-1.medium.com/max/1600/1*UUHvSixG7rX2EfNFTtqBDA.gif)
 
 ### Backpropagation 
