@@ -1,0 +1,1 @@
+En este documento se presentaran los resultados obtenidos de hacer una combinación entre las estructuras de MXNET y TensorFlow buscando optimizar el aprendizaje.
