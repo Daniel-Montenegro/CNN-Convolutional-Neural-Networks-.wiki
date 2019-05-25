@@ -164,20 +164,19 @@ Falta explicar lo de x_train y y_train
 classes = model.predict(x_test, batch_size=128)
 score = model.evaluate(x_test, y_test, verbose=0)
 ```
-*[Poner el código de regresión lineal]*
 
 > Cuando se desea construir RN más complejas y de mejor rendimiento se usan RN funcionales. Estas a diferencia de las `Secuenciales` permite que en entrenamiento o cálculos pueda saltarse capas o tomar capas que se entrenan o tienen entradas diferente a la capa que está realizando la capa inicial. Se podría decir que cualquier RN se podría hacer `funcional`  pero no sería eficiente y complicaría mucho el código. A continuación se mostrará un ejemplo de una red funcional: 
 
-*[Poner link a LeNet funcional]*
+[Ejemplo RN funcional](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5-funtional.ipynb)
 
 Para un mayor entendimiento del funcionamiento y sintaxis de [`keras`](https://keras.io/models/about-keras-models/) se recomienda visitar el sitio web. 
 
 # Ejemplos
 
-* **Regresión (ajuste)**
+* **Regresión (ajuste):** [Primer ejemplo (regresión lineal)](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/Primer_ejemplo_uso_keras.ipynb)
 
 
-* **Clasificación sencilla**
+* **Clasificación sencilla**: [Tercer ejemplo (Clasificación)](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/Tercer_ejemplo_uso_keras.ipynb)
 
 ## Reconocimiento de dígitos y imágenes
 
@@ -204,10 +203,17 @@ La arquitectura se puede observar en la siguiente imagen.
 
 * [LeNet-5 con ruido](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5-with-noise.ipynb) (*Este ejemplo contempla la introducción de ruido aleatorio en las imágenes*)
 
+* [LeNet-5 ruido linea](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/LeNet-5-with-noise-line.ipynb)
 
 * **VGG16:**Ha diferencia de LeNet VGG16 es una RN más compleja, contiene más capas convolucionales pero tiene el mismo número de clases (son 10 tipos de objetos). Al tener imágenes en RGB se debe.....
 
 ![VGG-16](https://neurohive.io/wp-content/uploads/2018/11/vgg16-1-e1542731207177.png)
+
+__Ejemplos__
+
+* [VGG-16 usando Cifar10](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/VGGNet-CIFAR.ipynb)
+
+* [VGG-16 usando Mnist](https://github.com/Daniel-Montenegro/CNN-Convolutional-Neural-Networks-/blob/master/VGGNet_Mnist.ipynb)
 
 
 ## ¿ Cómo lidiar con el overfitting ?
