@@ -281,7 +281,7 @@ donde ŷ es el valor predecido, y es el valor esperado y m es el número de ejem
 
 La gráfica anterior nos muestra cómo es el proceso para obtener los pesos óptimos (*gradient descent*). Se calcula la derivada en cada punto de la función de costo y se busca cual cumple con un mínimo local. 
 
-### Backpropagation 
+### Back-propagation 
 
-El Backpropagation (BP) es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optima de control. La cual hace uso del termino multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
+El Back-propagation (BP) es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optima de control. La cual hace uso del termino multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
 
