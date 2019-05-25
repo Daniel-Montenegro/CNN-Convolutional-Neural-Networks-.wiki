@@ -268,17 +268,20 @@ Para poder realizar un buen aprendizaje es necesario un buen conjunto de datos q
 ![Cifar10](https://cdn-images-1.medium.com/max/1200/1*SZnidBt7CQ4Xqcag6rd8Ew.png)
 
 ## Calculo de los pesos
-***
+
 El correcto cálculo de los pesos define el resultado del entrenamiento. Han existido una variedad de métodos para el calculo del mismo, el más común es el **gradient descent**, el cual consiste en minimizar la función de costo. En resumidas palabras el objetivo del **gradient descent** es encontrar los pesos para el cual la función de costo es mínima.
 
-Por lo general la función de costo se define como el error asociado en el entrenamiento, y se define de la siguiente manera para el Mean Squared Error :
+Por lo general la función de costo se define como el error asociado en el entrenamiento, y se define de la siguiente manera para el Mean Squared Error (MSE):
 
 ![Funtion cost](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMREy6afPTTTdHTv89hRfqy_B4pFrVlD6_voYdq_66bEobT5AUGQ)
 
-donde ŷ es el valor predecido, y es el expected value y m es el número de ejemplos del dataset 
+donde ŷ es el valor predecido, y es el valor esperado y m es el número de ejemplos del dataset 
 
 ![Gradient Descent](https://cdn-images-1.medium.com/max/1600/1*UUHvSixG7rX2EfNFTtqBDA.gif)
 
 La gráfica anterior nos muestra cómo se debe calcular *gradient descent* y es a partir del calculo de la derivada en cada punto. El mínimo de la función de costo se puede obtener a partir de igualar a cero la derivada de la función de costo.
 
 ### Backpropagation 
+
+El Backpropagation es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  
+
