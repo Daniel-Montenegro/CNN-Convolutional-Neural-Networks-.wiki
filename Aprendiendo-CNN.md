@@ -304,3 +304,5 @@ Donde W es la matriz de pesos, X es la matriz de valores de entrada y termino de
 La derivada se realiza a las tres variables del Lagrangiano y cada una implica una condición 
 
 ![Back propagation](https://www.researchgate.net/profile/Morteza_Esfandyari/publication/241741756/figure/fig2/AS:298577172680729@1448197753779/Back-propagation-multilayer-ANN-with-one-hidden-layer.png)
+
+.....
