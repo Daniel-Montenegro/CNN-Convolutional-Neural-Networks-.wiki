@@ -294,3 +294,13 @@ El Back-propagation (BP) es una de las formas más eficientes de calcular pesos 
 Siguiendo lo que nos presenta [Y. Le Cun, 1988], tenemos lo siguiente:
 
 Al usar la representación matemática del Lagrangiano se tiene la suma de funciones objetivos de salida. El algoritmo de BP son muy eficientes en el proceso de aprendizaje para multuples capas. El problema fundamental que se que se pretende solucionar es la evolución de la influencia de un parámetro sobre uan función cuya computación envuelve severos pasos elementales. 
+
+Con el objetivo de encontrar los pesos se busca minimizar la función de costo. Para ello se calcula la derivada en varias variables del Lagrangiano. 
+
+Ecuación de la derivada del Lagrangiano \nabla L (W,X,B) = 0 ---> condición de mínimo 
+
+Donde W es la matriz de pesos, X es la matriz de valores de entrada y termino de contraste (Describe la estructura la red)
+
+La derivada se realiza a las tres variables del Lagrangiano y cada una implica una condición 
+
+![Back propagation](https://www.researchgate.net/profile/Morteza_Esfandyari/publication/241741756/figure/fig2/AS:298577172680729@1448197753779/Back-propagation-multilayer-ANN-with-one-hidden-layer.png)
