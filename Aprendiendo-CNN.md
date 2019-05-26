@@ -293,4 +293,4 @@ El Back-propagation (BP) es una de las formas más eficientes de calcular pesos 
 
 Siguiendo lo que nos presenta [Y. Le Cun, 1988], tenemos lo siguiente:
 
-Al usar la representación matemática del Lagrangiano se tiene la suma de funciones objetivos de salida. El algoritmo de BP 
+Al usar la representación matemática del Lagrangiano se tiene la suma de funciones objetivos de salida. El algoritmo de BP son muy eficientes en el proceso de aprendizaje para multuples capas. El problema fundamental que se que se pretende solucionar es la evolución de la influencia de un parámetro sobre uan función cuya computación envuelve severos pasos elementales. 
