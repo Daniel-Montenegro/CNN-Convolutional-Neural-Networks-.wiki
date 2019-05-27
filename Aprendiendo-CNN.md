@@ -288,6 +288,7 @@ donde ŷ es el valor predecido, y es el valor esperado y m es el número de ejem
 La gráfica anterior nos muestra cómo es el proceso para obtener los pesos óptimos (*gradient descent*). Se calcula la derivada en cada punto de la función de costo y se busca cual cumple con un mínimo local. 
 
 ### Back-propagation 
+***
 
 ![Back-Propagation](https://www.nnwj.de/uploads/pics/1_2-backpropagation-net.gif)
 
