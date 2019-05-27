@@ -289,6 +289,8 @@ La gráfica anterior nos muestra cómo es el proceso para obtener los pesos ópt
 
 ### Back-propagation 
 
+![Back-Propagation](https://www.nnwj.de/uploads/pics/1_2-backpropagation-net.gif)
+
 El Back-propagation (BP) es una de las formas más eficientes de calcular pesos, además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optimazación de control. La cual hace uso de los multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
 
 Siguiendo lo que nos presenta [Y. Le Cun, 1988], tenemos lo siguiente:
