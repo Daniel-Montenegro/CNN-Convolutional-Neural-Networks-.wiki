@@ -289,20 +289,21 @@ La gráfica anterior nos muestra cómo es el proceso para obtener los pesos ópt
 
 ### Back-propagation 
 
-El Back-propagation (BP) es una de las formas más eficientes de calcular pesos y además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optima de control. La cual hace uso del termino multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
+El Back-propagation (BP) es una de las formas más eficientes de calcular pesos, además es un proceso basado matemáticamente de un proceso físico.  Este formalismo es inspirado en la teoría optimazación de control. La cual hace uso de los multiplicadores de Lagrange y es el método matemático usado para describir el BP [Y. Le Cun, 1988]. 
 
 Siguiendo lo que nos presenta [Y. Le Cun, 1988], tenemos lo siguiente:
 
-Al usar la representación matemática del Lagrangiano se tiene la suma de funciones objetivos de salida. El algoritmo de BP son muy eficientes en el proceso de aprendizaje para multuples capas. El problema fundamental que se que se pretende solucionar es la evolución de la influencia de un parámetro sobre uan función cuya computación envuelve severos pasos elementales. 
+Al usar la representación matemática del Lagrangiano se hace uso de la suma de funciones objetivos. El algoritmo de BP son muy eficientes en el proceso de aprendizaje para multuples capas. El problema fundamental que se que se pretende solucionar es la evolución de la influencia de un parámetro sobre una función cuya computación envuelve severos pasos elementales. 
 
-Con el objetivo de encontrar los pesos se busca minimizar la función de costo. Para ello se calcula la derivada en varias variables del Lagrangiano. 
+Con el objetivo de encontrar el valor de los pesos se busca minimizar la función de costo. Para ello se calcula la derivada en varias variables del Lagrangiano. 
 
 Ecuación de la derivada del Lagrangiano \nabla L (W,X,B) = 0 ---> condición de mínimo 
 
-Donde W es la matriz de pesos, X es la matriz de valores de entrada y termino de contraste (Describe la estructura la red)
+Donde W es la matriz de pesos, X es la matriz de valores de entrada y B es el termino de contraste (Describe la estructura de la red)
 
-La derivada se realiza a las tres variables del Lagrangiano y cada una implica una condición 
+La derivada se realiza a las tres variables del Lagrangiano (W,X,B) y cada una implica una condición para minimizar la función objetivo L(W,X,B).
+
+Como se ve en la siguiente figura el BP es un proceso de ir hacia adelante y atrás. El proceso de trabaja calculando los pesos para la capa que sigue, una vez se está en la capa que sigue se evalúa el "gradiente" y se re calculan los pesos con respecto a la capa anterior y se modifica el valor de los pesos. Esto ocurre para todas las capas, re-calculando los pesos en cada capas.
 
 ![Back propagation](https://www.researchgate.net/profile/Morteza_Esfandyari/publication/241741756/figure/fig2/AS:298577172680729@1448197753779/Back-propagation-multilayer-ANN-with-one-hidden-layer.png)
 
-.....
