@@ -14,5 +14,26 @@ Para ver si el problema que se presentaba con la hibridación era por un error e
 
 Usando dos CNN muy conocidas y básicas (LeNet-5 y VGG) se realizo lo siguiente:
 
-* Se entreno la red y se almacenaron los pesos y el modelo. Se corren las redes con dos **backend** (`mxnet` y `tensor flow`). Se corre `LeNet-5` y `VGG-16` con cada *backend*, cuando 
+* Se entreno la red y se almacenaron los pesos y el modelo. Se corren las redes con dos **backend** (`mxnet` y `tensor flow`). Se corre `LeNet-5` y `VGG-16` con cada *backend*.
+
+Editando el `backend`
+```
+{
+    "floatx": "float32",
+    "epsilon": 1e-07,
+    "backend": "tensorflow",
+    "image_data_format": "channels_first"
+}
+```
+
+Guardar el modelo y pesos
+```
+model.save("model_VGG16_mnist_adadelta_mxnet.h5")
+```
+
+```
+model.save_weights("model_VGG16_CIFAR10_adadelta.h5")
+```
+
+* Una vez se hayan entrenado la red y guardado los pesos y modelos. Ahora la red va a cargar el modelo ()
 
