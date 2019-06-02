@@ -12,7 +12,7 @@ Acá sería poner el problema que encontró Sheryl
 
 Para ver si el problema que se presentaba con la hibridación era por un error en el código o por una posible incopatibilidad entre mxnet y TF. 
 
-Usando dos CCN muy conocidas y básicas (LeNet-5 y VGG) se realizo lo siguiente:
+Usando dos CNN muy conocidas y básicas (LeNet-5 y VGG) se realizo lo siguiente:
 
-* Se entreno la red y se almacenaron los pesos y el modelo. Se usan dos **backend** `mxnet` y `tensor flow`
+* Se entreno la red y se almacenaron los pesos y el modelo. Se corren las redes con dos **backend** (`mxnet` y `tensor flow`). Se corre `LeNet-5` y `VGG-16` con cada *backend*, cuando 
 
