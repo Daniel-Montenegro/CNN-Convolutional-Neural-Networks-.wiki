@@ -35,5 +35,8 @@ model.save("model_VGG16_mnist_adadelta_mxnet.h5")
 model.save_weights("model_VGG16_CIFAR10_adadelta.h5")
 ```
 
-* Una vez se hayan entrenado la red y guardado los pesos y modelos. Ahora la red va a cargar el modelo ()
+* Una vez se hayan entrenado la red y guardado los pesos y modelos. Ahora la red va a cargar el modelo (ya no se usa la red que se creo) y se entrena con dicho modelo.
 
+```
+model = Model("model_VGG16_CIFAR10_adadelta.h5")
+```
