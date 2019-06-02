@@ -6,4 +6,13 @@ Durante los procesos de aprendizaje se determino que una forma de optimizar y da
 
 Con este propósito pretendemos unir las dos backend y obtener la mejor respuesta del entrenamiento, tanto en el ámbito del tiempo de procesamiento como en la certeza. Lamentablemente no se encuentra una forma de poder realizar dicho propósito, las dos arquitecturas no presentan estructuras en común. 
 
-Los mismos procesos de asignación en memoria y la realizan de operaciones presentan un problema fatal a la hora de combinar estos dos frameworks. En especial 
+Los mismos procesos de asignación en memoria y la realizan de operaciones presentan un problema fatal a la hora de combinar estos dos frameworks. El problema radica en el proceso de calcular el gradiente, ....
+
+Acá sería poner el problema que encontró Sheryl 
+
+Para ver si el problema que se presentaba con la hibridación era por un error en el código o por una posible incopatibilidad entre mxnet y TF. 
+
+Usando dos CCN muy conocidas y básicas (LeNet-5 y VGG) se realizo lo siguiente:
+
+* Se entreno la red y se almacenaron los pesos y el modelo. Se usan dos **backend** `mxnet` y `tensor flow`
+
